@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/InversionFilterManager",
+    "generatedAt":  "2026-06-01T06:20:15.6357947Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  155684,
+    "maps":  [
+                 {
+                     "name":  "main",
+                     "ref":  "refs/remotes/origin/main",
+                     "commit":  "fadc7ab5ccc79e7309624c593110db602d98f226",
+                     "path":  ".repo-intel/branches/remote-origin/main__fadc7ab5ccc7/repo-map-full.json",
+                     "bytes":  151893
+                 }
+             ]
+}
